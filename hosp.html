@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Patient Registration</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        display: flex;
+        justify-content: center;
+        padding: 40px;
+    }
+    .form-container {
+        background: #fff;
+        width: 420px;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+    label {
+        font-weight: 600;
+        margin-top: 10px;
+        display: block;
+    }
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        font-size: 15px;
+    }
+    button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 20px;
+        background: #28a745;
+        color: white;
+        font-size: 16px;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #218838;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="form-container">
+    <h2>Patient Registration</h2>
+
+    <label>Full Name</label>
+    <input type="text" placeholder="Enter full name">
+
+    <label>Age</label>
+    <input type="number" placeholder="Enter age">
+
+    <label>Gender</label>
+    <select>
+        <option>Select gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select>
+
+    <label>Contact Number</label>
+    <input type="text" placeholder="Enter phone number">
+
+    <label>Address</label>
+    <input type="text" placeholder="Enter address">
+
+    <label>Patient Type</label>
+    <select>
+        <option>Outpatient</option>
+        <option>Inpatient</option>
+    </select>
+
+    <label>Department</label>
+    <select>
+        <option>Select Department</option>
+        <option>General Medicine</option>
+        <option>Orthopedics</option>
+        <option>Pediatrics</option>
+        <option>Cardiology</option>
+    </select>
+
+    <label>Symptoms / Reason for Visit</label>
+    <textarea rows="3" placeholder="Describe symptoms"></textarea>
+
+    <button>Register Patient</button>
+</div>
+
+</body>
+</html>
